@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Aprendendo DOM 3 </title>
+</head>
+<body>
+    <h1> Exercício 3 </h1>
+  
+    <p id="text"> Testando e Aprendendo. </p>
+
+    <button onclick= "Aumentar()"> AUMENTAR </button>
+    <button onclick= "Diminuir()"> DIMINUIR </button>
+
+    <script>
+        function Aumentar() {
+            let p = document.getElementById("text");
+            p.style.fontSize = "30px";
+        }
+        function Diminuir() {
+            let p = document.getElementById("text");
+            p.style.fontSize = "10px";
+        }
+    </script>
+
+    </scrript>
+    
+</body>
+</html>

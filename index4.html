@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercício 4</title>
+</head>
+<body>
+    <h1> Exercício 4 </h1>
+     <input type="text" id="inputEx4">
+    <button onclick="mostrarInput()"> Cadastrar </button>
+    <ul id="listaEx4"></ul>
+
+    <script>
+       mostrarInput = () => {
+        let input= document.getElementById("inputEx4");
+        let lista= document.getElementById("listaEx4");
+
+        let novoItem= document.createElement("li");
+        novoItem.innerText= input.value;
+
+        lista.appendChild(novoItem);
+
+        input.value= "";
+       }
+   
+
+    </script>
+</body>
